@@ -1,0 +1,8 @@
+{
+  "name": "Travel AI Organizer",
+  "description": "A premium local-first AI-powered travel inventory organizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
